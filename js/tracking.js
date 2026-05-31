@@ -13,7 +13,7 @@
 // ─────────────────────────────────────────────
 
 const CINECART_GA4_ID    = 'G-DSH8JFTHDG';   // ← replace
-const CINECART_PIXEL_ID  = '830198659830170'; // ← replace
+const CINECART_PIXEL_ID  = '517991158551582'; // ← replace
 
 // ── Google Analytics 4 ────────────────────────
 (function loadGA4() {
