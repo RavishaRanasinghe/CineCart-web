@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineCart — Cinematic Merchandise Store</title>
+  <meta name="description" content="Discover premium movie & TV series merchandise. Collectibles, apparel, figures and more." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <!-- Tracking — loaded first -->
+  <script src="js/tracking.js" defer></script>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     HEADER
+════════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="CineCart Home">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" stroke="#c9a84c" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="13" stroke="#c9a84c" stroke-width="1" opacity=".5"/>
+          <circle cx="20" cy="20" r="3" fill="#c9a84c"/>
+          <rect x="18.5" y="2" width="3" height="6" rx="1" fill="#c9a84c" opacity=".7"/>
+          <rect x="18.5" y="32" width="3" height="6" rx="1" fill="#c9a84c" opacity=".7"/>
+          <rect x="2" y="18.5" width="6" height="3" rx="1" fill="#c9a84c" opacity=".7"/>
+          <rect x="32" y="18.5" width="6" height="3" rx="1" fill="#c9a84c" opacity=".7"/>
+          <rect x="6.5" y="5.2" width="3" height="5" rx="1" fill="#c9a84c" opacity=".4" transform="rotate(45 8 7.7)"/>
+          <rect x="28" y="28.3" width="3" height="5" rx="1" fill="#c9a84c" opacity=".4" transform="rotate(45 29.5 30.8)"/>
+        </svg>
+        <span class="logo-text">Ciné<span>Cart</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <button class="cart-btn" aria-label="View cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          Cart <span class="cart-count">0</span>
+        </button>
+        <button class="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero" aria-label="Welcome to CineCart">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        New Arrivals Available Now
+      </div>
+      <h1 class="hero-title">
+        Discover Your Next
+        <span class="accent">Favourite Collectible</span>
+      </h1>
+      <p class="hero-sub">
+        From iconic film props to limited-edition figures — explore curated movie and TV merchandise from the franchises you love. Every purchase is a piece of cinema history.
+      </p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          Browse Collection
+        </a>
+        <a href="#featured" class="btn btn-outline">Featured Products</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Products</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">80+</span>
+          <span class="stat-label">Franchises</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">12K+</span>
+          <span class="stat-label">Happy Fans</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-num">4.9★</span>
+          <span class="stat-label">Rating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider" aria-hidden="true"></div>
+
+<!-- ════════════════════════════════════════
+     CATEGORIES
+════════════════════════════════════════ -->
+<section class="section" id="categories" aria-label="Product categories">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Explore</span>
+      <h2 class="section-title">Shop by <span>Category</span></h2>
+    </header>
+    <div class="categories-grid" role="list">
+
+      <a href="products.html?cat=figures" class="category-card" role="listitem">
+        <div class="cat-icon" aria-hidden="true">🤺</div>
+        <div class="cat-name">Action Figures</div>
+        <div class="cat-count">124 items</div>
+      </a>
+
+      <a href="products.html?cat=apparel" class="category-card" role="listitem">
+        <div class="cat-icon" aria-hidden="true">👕</div>
+        <div class="cat-name">Apparel</div>
+        <div class="cat-count">98 items</div>
+      </a>
+
+      <a href="products.html?cat=posters" class="category-card" role="listitem">
+        <div class="cat-icon" aria-hidden="true">🖼</div>
+        <div class="cat-name">Posters &amp; Prints</div>
+        <div class="cat-count">67 items</div>
+      </a>
+
+      <a href="products.html?cat=collectibles" class="category-card" role="listitem">
+        <div class="cat-icon" aria-hidden="true">🏆</div>
+        <div class="cat-name">Collectibles</div>
+        <div class="cat-count">145 items</div>
+      </a>
+
+      <a href="products.html?cat=limited" class="category-card" role="listitem">
+        <div class="cat-icon" aria-hidden="true">✦</div>
+        <div class="cat-name">Limited Editions</div>
+        <div class="cat-count">39 items</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider" aria-hidden="true"></div>
+
+<!-- ════════════════════════════════════════
+     FEATURED PRODUCTS
+════════════════════════════════════════ -->
+<section class="section" id="featured" aria-label="Featured products">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Hand-picked</span>
+      <h2 class="section-title">Featured <span>Products</span></h2>
+    </header>
+
+    <div class="products-grid" role="list">
+
+      <!-- Card 1 -->
+      <article class="product-card" role="listitem" data-category="collectibles" data-franchise="dune">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <span class="badge badge-limited">Limited</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Desert Storm Stillsuit Statue</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Dune</div>
+          <h3 class="product-name">Paul Atreides Desert Storm Stillsuit Statue</h3>
+          <div class="product-footer">
+            <div>
+              <span class="product-price-old">$149.99</span>
+              <span class="product-price">$129.99</span>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="product-card" role="listitem" data-category="apparel" data-franchise="star-wars">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <span class="badge badge-new">New</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Mandalorian Creed Hoodie</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Star Wars</div>
+          <h3 class="product-name">The Mandalorian Creed Premium Hoodie</h3>
+          <div class="product-footer">
+            <span class="product-price">$69.99</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="product-card" role="listitem" data-category="figures" data-franchise="marvel">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Iron Man Mk-85 1:6 Scale</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Marvel</div>
+          <h3 class="product-name">Iron Man Mark 85 1:6 Scale Figure</h3>
+          <div class="product-footer">
+            <span class="product-price">$249.00</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="product-card" role="listitem" data-category="posters" data-franchise="oppenheimer">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <span class="badge badge-new">New</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Trinity Test Foil Print</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Oppenheimer</div>
+          <h3 class="product-name">Trinity Test Limited Foil Art Print — A2</h3>
+          <div class="product-footer">
+            <span class="product-price">$44.99</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="product-card" role="listitem" data-category="collectibles" data-franchise="lotr">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <span class="badge badge-limited">Limited</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">One Ring Replica</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Lord of the Rings</div>
+          <h3 class="product-name">The One Ring — Sterling Silver Replica</h3>
+          <div class="product-footer">
+            <div>
+              <span class="product-price-old">$89.99</span>
+              <span class="product-price">$74.99</span>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="product-card" role="listitem" data-category="apparel" data-franchise="barbie">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Dreamhouse Graphic Tee</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Barbie</div>
+          <h3 class="product-name">Dreamhouse Worlds Collide Graphic Tee</h3>
+          <div class="product-footer">
+            <span class="product-price">$34.99</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 7 -->
+      <article class="product-card" role="listitem" data-category="figures" data-franchise="batman">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <span class="badge badge-limited">Limited</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Dark Knight Polystone Bust</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">DC</div>
+          <h3 class="product-name">The Dark Knight — Cowl Polystone Bust</h3>
+          <div class="product-footer">
+            <span class="product-price">$199.00</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 8 -->
+      <article class="product-card" role="listitem" data-category="collectibles" data-franchise="interstellar">
+        <div class="product-image">
+          <div class="product-img-inner">
+            <span class="badge badge-new">New</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <div class="product-title-overlay">Tesseract Orrery Model</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Interstellar</div>
+          <h3 class="product-name">Tesseract Bookshelf Orrery — Brass Edition</h3>
+          <div class="product-footer">
+            <div>
+              <span class="product-price-old">$119.99</span>
+              <span class="product-price">$99.99</span>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /products-grid -->
+
+    <div style="text-align:center; margin-top:44px;">
+      <a href="products.html" class="btn btn-outline">View All Products</a>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider" aria-hidden="true"></div>
+
+<!-- ════════════════════════════════════════
+     TRENDING
+════════════════════════════════════════ -->
+<section class="section" id="trending" aria-label="Trending products">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Hot Right Now</span>
+      <h2 class="section-title">Trending <span>This Week</span></h2>
+    </header>
+    <div class="trending-scroll" role="list">
+
+      <article class="product-card" role="listitem" style="flex:0 0 240px">
+        <div class="product-image">
+          <div class="product-img-inner" style="background:linear-gradient(160deg,#1a0e28 0%,#280e14 100%)">
+            <button class="wishlist-btn" aria-label="Add to wishlist"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+            <div class="product-title-overlay">Stranger Things Demogorgon</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Stranger Things</div>
+          <h3 class="product-name">Demogorgon Articulated Figure</h3>
+          <div class="product-footer">
+            <span class="product-price">$59.99</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem" style="flex:0 0 240px">
+        <div class="product-image">
+          <div class="product-img-inner" style="background:linear-gradient(160deg,#0e2818 0%,#281800 100%)">
+            <button class="wishlist-btn" aria-label="Add to wishlist"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+            <div class="product-title-overlay">Avatar Pandora Globe</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Avatar</div>
+          <h3 class="product-name">Pandora Illuminated Globe — Collector Edition</h3>
+          <div class="product-footer">
+            <span class="product-price">$89.00</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem" style="flex:0 0 240px">
+        <div class="product-image">
+          <div class="product-img-inner" style="background:linear-gradient(160deg,#200e28 0%,#0e2020 100%)">
+            <span class="badge badge-limited">Limited</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+            <div class="product-title-overlay">Squid Game Guard Mask</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">Squid Game</div>
+          <h3 class="product-name">Guard Mask — Prop Replica</h3>
+          <div class="product-footer">
+            <span class="product-price">$39.99</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem" style="flex:0 0 240px">
+        <div class="product-image">
+          <div class="product-img-inner" style="background:linear-gradient(160deg,#28180e 0%,#0e1828 100%)">
+            <button class="wishlist-btn" aria-label="Add to wishlist"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+            <div class="product-title-overlay">John Wick Tactical Tee</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">John Wick</div>
+          <h3 class="product-name">Continental Hotel Tactical Tee</h3>
+          <div class="product-footer">
+            <span class="product-price">$42.00</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem" style="flex:0 0 240px">
+        <div class="product-image">
+          <div class="product-img-inner" style="background:linear-gradient(160deg,#1e0a14 0%,#0a1e14 100%)">
+            <span class="badge badge-new">New</span>
+            <button class="wishlist-btn" aria-label="Add to wishlist"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+            <div class="product-title-overlay">Witcher Medallion</div>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-franchise">The Witcher</div>
+          <h3 class="product-name">Wolf School Medallion — Silver</h3>
+          <div class="product-footer">
+            <span class="product-price">$28.99</span>
+            <button class="add-to-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider" aria-hidden="true"></div>
+
+<!-- ════════════════════════════════════════
+     NEWSLETTER
+════════════════════════════════════════ -->
+<section class="newsletter-section" aria-label="Newsletter signup">
+  <div class="container">
+    <div class="newsletter-inner">
+      <span class="section-label">Stay in the Loop</span>
+      <h2 class="section-title" style="margin-bottom:10px">Get <span>Early Access</span></h2>
+      <p style="color:var(--text-muted);font-size:.95rem;margin-top:10px">New drops, limited editions and exclusive deals — delivered to your inbox.</p>
+      <form class="newsletter-form" aria-label="Newsletter subscription">
+        <label for="newsletter-email" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">Email address</label>
+        <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Your email address" autocomplete="email" required />
+        <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+      </form>
+      <p style="font-size:.75rem;color:var(--text-dim);margin-top:14px">Part of an academic research study. No spam. Unsubscribe anytime.</p>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider" aria-hidden="true"></div>
+
+<!-- ════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════ -->
+<section class="section" id="about" aria-label="Customer testimonials">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Fans Love Us</span>
+      <h2 class="section-title">What Our <span>Community</span> Says</h2>
+    </header>
+    <div class="testimonials-grid" role="list">
+
+      <article class="testimonial-card" role="listitem">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-text">"The One Ring replica is absolutely stunning — the weight and detail are beyond what I expected. Fast delivery and beautiful packaging too. CineCart is my go-to for serious collectors."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">AK</div>
+          <div>
+            <div class="author-name">Aryan K.</div>
+            <div class="author-tag">Verified Buyer · Colombo</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card" role="listitem">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="testimonial-text">"I ordered the Mandalorian hoodie and it arrived in perfect condition. The quality is genuinely premium — thick material, perfect print. Already ordered two more for friends."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">SP</div>
+          <div>
+            <div class="author-name">Sanduni P.</div>
+            <div class="author-tag">Verified Buyer · Kandy</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testimonial-card" role="listitem">
+        <div class="stars" aria-label="4 stars">★★★★★</div>
+        <p class="testimonial-text">"As a Dune fan I was sceptical, but the Paul Atreides statue exceeded my expectations. The base detail is museum-quality. Shipped fast and arrived with zero damage. 10/10."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" aria-hidden="true">RM</div>
+          <div>
+            <div class="author-name">Ravindu M.</div>
+            <div class="author-tag">Verified Buyer · Galle</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main><!-- /main -->
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div>
+        <div class="logo" style="margin-bottom:14px">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="19" stroke="#c9a84c" stroke-width="1.5"/>
+            <circle cx="20" cy="20" r="3" fill="#c9a84c"/>
+            <rect x="18.5" y="2" width="3" height="6" rx="1" fill="#c9a84c" opacity=".7"/>
+            <rect x="18.5" y="32" width="3" height="6" rx="1" fill="#c9a84c" opacity=".7"/>
+            <rect x="2" y="18.5" width="6" height="3" rx="1" fill="#c9a84c" opacity=".7"/>
+            <rect x="32" y="18.5" width="6" height="3" rx="1" fill="#c9a84c" opacity=".7"/>
+          </svg>
+          <span class="logo-text">Ciné<span>Cart</span></span>
+        </div>
+        <p class="footer-tagline">"Where Fandom Meets Fashion"</p>
+        <p class="footer-brand-desc">Your destination for premium movie &amp; TV series merchandise. We curate the finest collectibles, apparel, and limited editions from the franchises you love.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="products.html" class="footer-link">Products</a></li>
+          <li><a href="index.html#about" class="footer-link">About</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="#" class="footer-link privacy-trigger">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Social -->
+      <div>
+        <div class="footer-col-title">Follow Us</div>
+        <div class="footer-social-links">
+          <a href="https://instagram.com/cinecart.store" class="footer-social-btn" target="_blank" rel="noopener" data-social="instagram" aria-label="CineCart on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+          <a href="https://facebook.com/cinecart.store" class="footer-social-btn" target="_blank" rel="noopener" data-social="facebook" aria-label="CineCart on Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Facebook
+          </a>
+          <a href="https://tiktok.com/@cinecart.store" class="footer-social-btn" target="_blank" rel="noopener" data-social="tiktok" aria-label="CineCart on TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34l-.01-8.83a8.18 8.18 0 0 0 4.78 1.52V4.55a4.85 4.85 0 0 1-1-.14z"/></svg>
+            TikTok
+          </a>
+          <a href="https://youtube.com/@cinecart" class="footer-social-btn" target="_blank" rel="noopener" data-social="youtube" aria-label="CineCart on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <a href="mailto:research@cinecart.store" class="footer-contact-email">research@cinecart.store</a>
+        <a href="contact.html" class="footer-link" style="display:block;margin-bottom:14px">Contact Page →</a>
+        <div class="footer-research-note">
+          This website is operated as part of an academic research study on personalised recommendations in e-commerce.
+        </div>
+        <a href="#" class="footer-privacy-link privacy-trigger">Privacy Policy</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="gold-divider" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 CineCart Research Project. All rights reserved.</p>
+      <p class="footer-research-bar">All data collected is used solely for academic research purposes.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <polyline points="18 15 12 9 6 15"/>
+  </svg>
+</button>
+
+<!-- Privacy Modal -->
+<div class="modal-overlay" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="modal-box">
+    <button class="modal-close" aria-label="Close privacy policy">✕</button>
+    <h2 class="modal-title" id="privacy-title">Privacy Policy</h2>
+    <div class="modal-body">
+      <p><strong>CineCart Research Project</strong> is an academic research website studying consumer behaviour in movie merchandise e-commerce.</p>
+      <p><strong>Data Collected:</strong> This site uses Google Analytics 4 and Meta Pixel to collect anonymised behavioural data, including page views, product interactions, clicks, and form submissions.</p>
+      <p><strong>Purpose:</strong> All data is collected exclusively for academic research on personalised recommendations and consumer engagement. No data is sold to third parties.</p>
+      <p><strong>Cookies:</strong> Analytics cookies are set by Google and Meta to track sessions and events. By using this site, you consent to this tracking in accordance with applicable data protection laws.</p>
+      <p><strong>Contact:</strong> For any queries regarding your data, contact us at <a href="mailto:research@cinecart.store" style="color:var(--gold)">research@cinecart.store</a>.</p>
+      <p><strong>Your Rights:</strong> You may request deletion of any personally identifiable data by contacting the research team directly.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
